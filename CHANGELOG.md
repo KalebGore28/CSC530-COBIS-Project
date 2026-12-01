@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.1](https://github.com/KalebGore28/CSC530-COBIS-Project/compare/v0.4.0...v0.4.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** patch vite-plus, cross-spawn and minimatch advisories ([15fa7b4](https://github.com/KalebGore28/CSC530-COBIS-Project/commit/15fa7b4d4fd24280fabdee5d5b8d43f3c8807396))
+* keep chart axis labels in muted-foreground on recharts 3.11 ([1efe679](https://github.com/KalebGore28/CSC530-COBIS-Project/commit/1efe6790cc0b9d1172a6c82c39fe0a88b4ebc020))
+
 ## [0.4.0](https://github.com/KalebGore28/CSC530-COBIS-Project/compare/v0.3.0...v0.4.0) (2026-11-19)
 
 
